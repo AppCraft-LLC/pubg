@@ -6,6 +6,7 @@
 
       // List here all brains your want to fight in necessary order
 const cfg_sources = [
+        "br_labumbu.js",
         "br_edmund.js",
         "br_bulletbull.js",
         "br_dexter.js",
